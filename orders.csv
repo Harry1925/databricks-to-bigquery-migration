@@ -1,0 +1,13 @@
+order_id,customer_id,product_id,quantity,order_date,order_status
+5001,101,201,1,2026-02-01,Delivered
+5002,102,202,2,2026-02-02,Delivered
+5003,103,203,1,2026-02-03,Shipped
+5004,104,204,3,2026-02-04,Delivered
+5005,105,205,1,2026-02-05,Processing
+5006,106,206,2,2026-02-06,Delivered
+5007,101,202,1,2026-02-07,Delivered
+5008,107,201,1,2026-02-08,Shipped
+5009,108,204,2,2026-02-09,Processing
+5010,102,205,1,2026-02-10,Delivered
+5011,103,206,1,2026-02-11,Delivered
+5012,104,203,2,2026-02-12,Shipped
